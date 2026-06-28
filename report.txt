@@ -1,0 +1,15 @@
+Info: X scale constrained.
+Info: Y scale constrained.
+Plotted to 'D:\kicad\project6\project6-F_Cu.gbr'.
+Plotted to 'D:\kicad\project6\project6-In1_Cu.gbr'.
+Plotted to 'D:\kicad\project6\project6-In2_Cu.gbr'.
+Plotted to 'D:\kicad\project6\project6-B_Cu.gbr'.
+Plotted to 'D:\kicad\project6\project6-F_Paste.gbr'.
+Plotted to 'D:\kicad\project6\project6-B_Paste.gbr'.
+Plotted to 'D:\kicad\project6\project6-F_Silkscreen.gbr'.
+Plotted to 'D:\kicad\project6\project6-B_Silkscreen.gbr'.
+Plotted to 'D:\kicad\project6\project6-F_Mask.gbr'.
+Plotted to 'D:\kicad\project6\project6-B_Mask.gbr'.
+Plotted to 'D:\kicad\project6\project6-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\kicad\project6\project6-job.gbrjob'.
+Info: Done.
